@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kathir Kavin Kumar - Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <!-- Internal CSS -->
+    <style>
+        .home {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 50px;
+        }
+        
+        .home .intro {
+            max-width: 50%;
+        }
+        .home .intro h1 {
+            font-size: 30px;
+            font-weight: bold;
+        }
+        .home .intro p {
+           
+            margin: 15px 0;
+            color: #444;
+            font-size: larger;
+            font-weight: 500;
+        }
+        .home .btn {
+            padding: 10px 20px;
+            border: 2px solid #a11d1d;
+            background: white;
+            color: #a11d1d;
+            border-radius: 8px;
+            cursor: pointer;
+        }
+        .home .btn:hover {
+            background: #a11d1d;
+            color: white;
+        }
+        .home .profile-pic img {
+            width: 260px;
+            height: auto;
+            border-radius: 15px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+        }
+       
+    </style>
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav>
+        <h2 style="color:#a11d1d;"><b><i class="fa-solid fa-code"></i> KKK</b></h2> <!-- Inline CSS -->
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="skills.html">Skills</a></li>
+            <li><a href="education.html">Education</a></li>
+            <li><a href="contact.html">Contact Me</a></li>
+        </ul>
+        <a href="contact.html" style="color:#a11d1d; font-weight:bold; text-decoration:none;">✉ Contact Me</a> <!-- Inline CSS -->
+    </nav>
+
+    <!-- Home Section -->
+    <section id="home" class="home">
+        <div class="intro">
+            <h1>I'm Kathir Kavin Kumar</h1>
+            <p>19-year-old AI/ML Student with a deep passion for crafting elegant and user-friendly websites. 
+            With a creative mindset and strong technical skills, I specialize in turning web ideas into 
+            visually stunning and functional realities.</p>
+            <button class="btn" onclick="window.location.href='contact.html'">Contact Me</button>
+        </div>
+        <div class="profile-pic">
+            <img src="main-image.jpg" alt="Kathir Kavin Kumar">
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p style="font-weight: 700;">© 2025 • M.KKK • All Rights Reserved</p>
+        <div class="socials">
+            <a href="#"><i class="fab fa-facebook"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-linkedin"></i></a>
+            <a href="#"><i class="fab fa-github"></i></a>
+        </div>
+    </footer>
+</body>
+</html>
